@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_AutomatBauturi_behav/xsimk.exe -simmode gui -wdb tb_AutomatBauturi_behav.wdb -simrunnum 0 -socket 49184
+Design successfully loaded
+Design Loading Memory Usage: 30220 KB (Peak: 30220 KB)
+Design Loading CPU Usage: 827 ms

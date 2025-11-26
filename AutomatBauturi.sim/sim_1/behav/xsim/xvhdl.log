@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Facultate/Anul 2/Semestrul 1/Pclp4 hard/AutomatBauturiFinal/AutomatBauturi/AutomatBauturi.srcs/sim_1/new/1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'AutomatBauturi'
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Facultate/Anul 2/Semestrul 1/Pclp4 hard/AutomatBauturiFinal/AutomatBauturi/AutomatBauturi.srcs/sim_1/new/2.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_AutomatBauturi'

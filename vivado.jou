@@ -1,0 +1,28 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Wed Nov 26 13:16:09 2025
+# Process ID         : 27992
+# Current directory  : D:/Facultate/Anul 2/Semestrul 1/Pclp4 hard/AutomatBauturiFinal/AutomatBauturi
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent27376 D:\Facultate\Anul 2\Semestrul 1\Pclp4 hard\AutomatBauturiFinal\AutomatBauturi\AutomatBauturi.xpr
+# Log file           : D:/Facultate/Anul 2/Semestrul 1/Pclp4 hard/AutomatBauturiFinal/AutomatBauturi/vivado.log
+# Journal file       : D:/Facultate/Anul 2/Semestrul 1/Pclp4 hard/AutomatBauturiFinal/AutomatBauturi\vivado.jou
+# Running On         : Jarvis
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz
+# CPU Frequency      : 2803 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16859 MB
+# Swap memory        : 18253 MB
+# Total Virtual      : 35113 MB
+# Available Virtual  : 7290 MB
+#-----------------------------------------------------------
+start_gui
+open_project {D:/Facultate/Anul 2/Semestrul 1/Pclp4 hard/AutomatBauturiFinal/AutomatBauturi/AutomatBauturi.xpr}
+launch_simulation
+open_wave_config {D:/Facultate/Anul 2/Semestrul 1/Pclp4 hard/AutomatBauturiFinal/AutomatBauturi/tb_AutomatBauturi_behav.wcfg}
+source tb_AutomatBauturi.tcl

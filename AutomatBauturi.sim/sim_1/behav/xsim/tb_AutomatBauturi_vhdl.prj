@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../AutomatBauturi.srcs/sim_1/new/1.vhd" \
+"../../../../AutomatBauturi.srcs/sim_1/new/2.vhd" \
+
+# Do not sort compile order
+nosort
